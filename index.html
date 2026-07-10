@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Sabor Andino</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#8B0000;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        nav{
+            background:#600000;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .banner{
+            background:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4") center/cover;
+            height:400px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .banner h2{
+            background:rgba(0,0,0,.6);
+            padding:20px;
+            border-radius:10px;
+            font-size:40px;
+        }
+
+        section{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        h2{
+            color:#8B0000;
+            margin-bottom:20px;
+        }
+
+        .menu{
+            display:flex;
+            justify-content:space-around;
+            flex-wrap:wrap;
+        }
+
+        .plato{
+            background:white;
+            width:280px;
+            margin:15px;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 0 10px rgba(0,0,0,.2);
+            text-align:center;
+        }
+
+        .plato img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+
+        .plato h3{
+            margin:15px 0;
+        }
+
+        .plato p{
+            padding:10px;
+        }
+
+        .precio{
+            color:#8B0000;
+            font-size:22px;
+            font-weight:bold;
+            margin-bottom:20px;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#8B0000;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            cursor:pointer;
+            border-radius:5px;
+        }
+
+        button:hover{
+            background:#a30000;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 Restaurante Sabor Andino</h1>
+    <p>La mejor comida tradicional con un toque moderno.</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#menu">Menú</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="banner" id="inicio">
+    <h2>¡Bienvenido a Sabor Andino!</h2>
+</div>
+
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        Somos un restaurante dedicado a ofrecer platos típicos preparados con ingredientes
+        frescos y de la mejor calidad. Nuestro objetivo es brindar una experiencia gastronómica
+        inolvidable para toda la familia.
+    </p>
+</section>
+
+<section id="menu">
+
+<h2>Nuestro Menú</h2>
+
+<div class="menu">
+
+<div class="plato">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Plato 1">
+<h3>Filete a la Parrilla</h3>
+<p>Carne premium acompañada de papas y ensalada.</p>
+<p class="precio">$15.00</p>
+</div>
+
+<div class="plato">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pizza">
+<h3>Pizza Especial</h3>
+<p>Pizza artesanal con ingredientes frescos.</p>
+<p class="precio">$12.00</p>
+</div>
+
+<div class="plato">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Pasta">
+<h3>Pasta Italiana</h3>
+<p>Pasta con salsa de tomate y queso parmesano.</p>
+<p class="precio">$10.00</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contáctanos</h2>
+
+<form>
+
+<label>Nombre</label>
+<input type="text" placeholder="Ingrese su nombre">
+
+<label>Correo</label>
+<input type="email" placeholder="Ingrese su correo">
+
+<label>Mensaje</label>
+<textarea rows="5" placeholder="Escriba su mensaje"></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Restaurante Sabor Andino | Teléfono: +591 70000000</p>
+<p>La Paz - Bolivia</p>
+</footer>
+
+</body>
+</html>
